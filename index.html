@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Таємне запрошення для Софії ✨</title>
+  <meta name="description" content="Маленька пригода-приглашення для Софії на 29.08.2025" />
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="container">
+    <section id="screen-intro" class="screen active">
+      <h1>Привіт, Софіє! ✨</h1>
+      <p>Перед тим як побачити запрошення, пройди маленький квест.</p>
+      <button class="btn" id="startBtn">Почати пригоду</button>
+    </section>
+
+    <section id="screen-scratch" class="screen">
+      <h2>1/3 — Відкрий код</h2>
+      <p class="hint">Акуратно “зітри” сіре поле, щоб побачити код.</p>
+      <div class="scratch-wrap">
+        <canvas id="scratchCanvas" width="320" height="180"></canvas>
+        <div id="scratchUnder">
+          <div class="under-note">КОД: <strong>2908</strong></div>
+        </div>
+      </div>
+      <button class="btn" id="toLock" disabled>Далі</button>
+    </section>
+
+    <section id="screen-lock" class="screen">
+      <h2>2/3 — Перевір себе</h2>
+      <p class="hint">Введи код, який ти знайшла.</p>
+      <div class="lock">
+        <input type="text" id="codeInput" inputmode="numeric" maxlength="4" placeholder="▢▢▢▢">
+        <button class="btn" id="checkCode">Відкрити</button>
+        <div id="codeMsg" class="msg"></div>
+      </div>
+    </section>
+
+    <section id="screen-sliders" class="screen">
+      <h2>3/3 — Тонке налаштування</h2>
+      <p class="hint">Вистав повзунки так, щоб захід сонця став ідеальним 🌇</p>
+      <div class="sliders">
+        <label>Небо <input type="range" min="0" max="100" value="10" id="s1"></label>
+        <label>Сяйво <input type="range" min="0" max="100" value="90" id="s2"></label>
+        <label>Шепіт вітру <input type="range" min="0" max="100" value="50" id="s3"></label>
+      </div>
+      <div id="sliderMsg" class="msg"></div>
+      <button class="btn" id="finishBtn" disabled>Показати запрошення</button>
+    </section>
+
+    <section id="screen-invite" class="screen">
+      <div class="invite-card">
+        <h2>Софіє,</h2>
+        <p>Запрошую тебе на побачення <strong>29.08.2025</strong> у Львові 💫</p>
+        <p>Обіцяю теплий вечір, легкі розмови і маленькі сюрпризи.</p>
+        <div class="downloads">
+          <a class="btn ghost" href="zaprosennia_sofii_29-08-2025.pdf" download>Завантажити листівку (PDF)</a>
+          <a class="btn ghost" href="date_2025-08-29.ics" download>Додати в календар (.ics)</a>
+        </div>
+        <p class="small">P.S. Напишу деталі місця, як тільки скажеш «так» :)</p>
+      </div>
+      <canvas id="confetti"></canvas>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

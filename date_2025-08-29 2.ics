@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Private Invite//Sofia Date//UA
+BEGIN:VEVENT
+UID:sofia-date-20250829@example.com
+DTSTAMP:20250801T120000Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:Наш вечір разом
+DESCRIPTION:Зустрінемось у Львові. Деталі отримаєш на місці зустрічі ;)
+LOCATION:Львів
+END:VEVENT
+END:VCALENDAR
